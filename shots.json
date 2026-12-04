@@ -1,0 +1,6 @@
+[
+  { "name": "1-play.jpg", "query": "?shot=play&seed=507", "wait": 2000 },
+  { "name": "2-howto.jpg", "query": "?shot=howto&seed=507", "wait": 2000 },
+  { "name": "3-feedback.jpg", "query": "?shot=feedback&seed=507", "wait": 2000 },
+  { "name": "4-end.jpg", "query": "?shot=end&seed=507", "wait": 2000 }
+]

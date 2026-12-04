@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MUTAGEN: a word-evolution lab</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header class="top">
+    <div class="brand">
+      <div class="logo" aria-label="Mutagen"><span class="helix">⟆</span>MUTA<span class="gen">GEN</span></div>
+      <span id="modeTag" class="mode-tag">Normal</span>
+      <div class="tagline">One change per turn; the new word must contain the dose.</div>
+    </div>
+    <div class="stats">
+      <div class="stat"><span class="lbl">Score</span><b id="score">0</b></div>
+      <div class="stat"><span class="lbl">Streak</span><b id="streak">×1</b></div>
+      <div class="stat"><span class="lbl">Dose</span><b id="doseNo">1/12</b></div>
+      <div class="stat"><span class="lbl">Vials</span><div id="vials" class="vials"></div></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel lineage-panel">
+      <h2>Lineage</h2>
+      <ol id="lineage" class="lineage"></ol>
+      <div class="track-box"><span class="lbl">Dose track</span><div id="track" class="track"></div></div>
+    </section>
+
+    <section class="lab">
+      <div class="queue">
+        <div class="dose-now">
+          <span class="lbl">Now dosing</span>
+          <div id="fuse" class="fuse"><div id="doseNow" class="vial-big">E</div><span id="fuseSec" class="fuse-sec">45</span></div>
+        </div>
+        <div class="dose-next">
+          <span class="lbl">Next</span>
+          <div id="doseNext" class="next-row"></div>
+        </div>
+        <div class="dose-info">
+          <div id="turnRule" class="turn-rule"></div>
+          <div class="sub-info"><span id="viable" class="viable"></span><span id="note" class="note"></span></div>
+        </div>
+      </div>
+
+      <div class="specimen-block">
+        <span class="lbl">Specimen</span>
+        <div id="specimen" class="tiles big"></div>
+      </div>
+      <div class="flow-arrow">▼ mutate into ▼</div>
+      <div id="entry" class="tiles entry"></div>
+      <div id="preview" class="preview"></div>
+
+      <div class="buttons">
+        <button id="btnMutate" class="btn primary">Mutate <kbd>Enter</kbd></button>
+        <button id="btnHint" class="btn">Hint −5 <kbd>Tab</kbd></button>
+        <button id="btnPurge" class="btn danger">Purge dose</button>
+        <button id="btnPause" class="btn">Pause <kbd>Esc</kbd></button>
+      </div>
+      <div id="keyboard" class="keyboard"></div>
+    </section>
+
+    <aside class="panel rules">
+      <h2>How to mutate <span class="toggles"><button id="btnMusic" class="snd" title="Toggle music">♫ Music</button><button id="btnSound" class="snd" title="Toggle sound effects">♪ SFX</button></span></h2>
+      <ol class="rule-list">
+        <li>Each turn the lab injects a <b class="c-dose">DOSE</b> letter.</li>
+        <li><b>One mutation</b> into a real word that <b class="c-dose">contains the dose</b> (keeping it counts).</li>
+        <li class="lexnote">Lab lexicon: ~7,800 common words, plurals and <span class="nw">-ed/-ing</span> forms. SCRAMBLE = any anagram.</li>
+      </ol>
+      <div class="ops">
+        <div class="op op-splice"><span class="badge">+ SPLICE</span><span class="ex">STAR → STAR<u>E</u></span></div>
+        <div class="op op-swap"><span class="badge">⇄ SWAP</span><span class="ex">C<u>A</u>RE → C<u>O</u>RE</span></div>
+        <div class="op op-snip"><span class="badge">− SNIP</span><span class="ex">P<s>L</s>ANT → PANT</span></div>
+        <div class="op op-scramble"><span class="badge">↻ SCRAMBLE ×2</span><span class="ex">LIVE → EVIL</span></div>
+      </div>
+      <ol class="rule-list" start="3">
+        <li>Points = <b>mass</b> × <b class="c-gold">streak</b> (up to ×3). Splice or swap in <b class="c-dose">the dose itself</b>: ×1.5. Hints −5 each.</li>
+        <li><b id="ruleFuse" class="c-gold">45 s fuse</b>: <span id="ruleSpeed">+1 per 3 s left over 15 s</span> (max <b class="c-gold">+10</b>). Burn out or <b class="c-red">Purge</b>: −1 vial.</li>
+        <li id="ruleGoal">Survive <b>12 doses</b> with a vial left.</li>
+      </ol>
+      <div class="mass"><span class="lbl">Letter mass</span>
+        <div class="mrow"><b>1</b><span>A E I O U L N R S T</span></div>
+        <div class="mrow"><b>2</b><span>D G H M</span></div>
+        <div class="mrow"><b>3</b><span>B C F P W Y</span></div>
+        <div class="mrow"><b>4</b><span>K V</span><b>6</b><span>J X</span><b>8</b><span>Q Z</span></div>
+      </div>
+      <div class="controls"><b>Keys:</b> type letters · <kbd>Enter</kbd> mutate · <kbd>⌫</kbd> erase · <kbd>Tab</kbd> hint · <kbd>Esc</kbd> pause · or click the keypad</div>
+    </aside>
+  </main>
+
+  <div id="overlay" class="overlay hidden"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

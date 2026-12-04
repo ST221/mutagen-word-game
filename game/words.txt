@@ -1,0 +1,252 @@
+# MUTAGEN lexicon - written by hand for this game.
+# Sections tell the loader how to grow each base word:
+#   [verb]  regular verbs: adds -s/-es/-ies, -ed, -ing (with the usual spelling rules)
+#   [noun]  nouns (and verbs) that take a plain plural: -s/-es/-ies
+#   [plain] used exactly as written (irregular forms, adjectives, small words)
+[verb]
+act add aim ask bake ban bark bat bathe beg blame blend blink bless bloom boast boil bolt boost bore bounce bow brew brush bump burn buzz
+call calm camp care carve cash cause chase chat cheat check cheer chew chill chirp chop clap clash clean clear climb clip close coach coil cook cool copy count cover crack crash crave crawl croak cross crowd crown cruise crush cry cure curl curse
+dance dare dash date delay dent dine dip drag drain drape dream dress drift drill drip droop drop drown drum dry duck dump dust
+earn end enjoy enter face fade fail fan farm fear file fill film fire fish fit fix flap flash flick flinch flip flirt float flock flood flow fold form frame frown fry fume
+gain gasp gaze gleam glide glow glue grab grasp greet grin grip groan growl grunt guess guide gulp hail hand hate haul head heal heat help hire hiss honk hook hop hope hover howl hug hum hunch hunt hurry
+ignore itch jam jog join joke jolt jump kick kill kiss knock land last laugh lick lift like limp line list live load lock look loom love lurk
+mail mark mash melt mend milk miss mix moan mock mope move nail name need nest nod note nudge open order pack paint pant park pass paste pat pause paw peck peek peel peer pick pile pinch pitch plan plant play plead plot plow pluck plug plunge poach point poke pop pour pout pray press prowl prune pull pump punch purr push
+race raid rain raise rake ramp rant reap rest rinse roam roar roast rob rock roll rot rub rush rust
+sag sail salt save scan scare scold scoop score scowl scrub seal shape share shift shock shop shout sigh sign sip skate slam slip smash smell smile smoke snap sniff snore snort snow soak soar sob sort spark spell spill spoil spot spray sprint squeal stack stalk stamp star stare start stay steer step stir stomp stop store storm stroll strum stuff stun sulk surf swap swat sway swirl
+talk tame tap taste tease test thank thump tick tip toast toss touch tour tow trace trade trap trick trim trip trot trust try tuck tug turn twist type
+use vote vow wade wail wait walk wander want warm warn wash waste watch wave weigh wheel whip whirl wink wipe wish work worry wrap yank yawn yell yelp zip zoom
+hatch latch patch match stitch scratch snatch fetch sketch stretch wrench clench drench quench crunch munch lunch bunch
+part start dart chart harm charm alarm print paint faint plant slant grant chant scent hint mint tint dent vent rent tent
+sound pound round bound found mound ground glance prance dance trance
+claim clamp clamor cramp crank crate dread dwell elect evict exist expect fasten flatter gather glimmer haunt hitch hustle impress inform invent jingle juggle kindle knit
+level limit linger listen lower mutter offer paddle pedal pester pilot polish ponder powder prance prefer present prevent protect punish puzzle quiz rattle reach recall relax remain remind repeat report rescue return reward rumble sample settle shelter shiver shower signal simmer sizzle slice smudge snack sneeze sniffle spoon sprout squash squeeze stumble suffer support tackle tangle tickle topple travel trickle tumble twinkle visit wobble wonder wrestle wriggle
+[noun]
+ant ape apple arch arm army ash atom aunt axe
+baby back badge bag ball band bank bar barn base basket bath bay beach bead beak beam bean bear beard bed bee beet bell belt bench berry bike bill bird bit blade blanket block blob blot boat body bomb bone book boot bottle bowl box brain branch brick bride bridge broom bud bug bulb bull bun bus bush butter button
+cab cabin cage cake camel can candle cane cap cape car card cart case castle cat cave cell chain chair chalk cheek cheese chef cherry chest chick chin chip city clam class claw clay cliff clock cloud clown club coat cob code coin colt comb cone cord core corn couch cow crab crane crate crib crow cube cup cupboard
+dad daisy day deck den desk diary dime dinner dish disk dock dog doll dome donkey door dot dove dragon drawer duke dune dusk
+eagle ear egg elbow engine eye fact fairy farm feast feather fence ferry fig finger fist flag flame flea fleet floor flower flute fly foal fog fork fort fox frog fruit fur
+game gap garden gate gem ghost giant gift girl glass glove goal goat gown grape graph grass grave gull gum gun
+hall ham hat hawk hen hill hip hive hog hole home horn horse hose host hour house hut
+ice idea igloo inch ink inn island jar jaw jeep jet jewel jug key kid king kit kite kitten knee knot
+lab ladder lady lake lamb lamp lane lap leg lemon lid lily lime lion lip lizard log lord lot lunch
+map maple mask mat meal medal mile mill mind mine mitt mole monk monkey month moon moth motor mug mule
+nap neck needle nerve net nose nut oak oar oat ocean oil onion orbit otter oven owl
+pad page pail pal palm pan panda parent party path pea peach pear pearl pebble pen penny pet piano pie pig pill pillow pin pine pipe pit pizza planet plate plum pod poem pole pond pony pool port pot puppy
+queen quest rabbit raft rag rail ram ranch rat ray reed ring river road robe robot rod roof room root rope rose rug ruler
+sack saddle sail sand scarf school sea seat seed shed shell ship shirt shoe shore shovel sink sister skirt sky sled slope slot snake sock sofa son song soup spider spoon square stair stem stone stool storm story stove straw street string sun swan sword
+table tail tank tap tea team tear tie tiger toad toe tool top torch tower town toy track train tray tree trunk tub tube tulip turkey turtle twig
+uncle valley van vase vest vine violin wagon wall wand wasp web whale wig window wing wire witch word worm yard year yak zoo zebra
+ace age aid air alley angel apron area auto award bait bale ballad bandit barrel basin bass beast beetle bishop blank blaze blimp blink bloc board bonnet boss bough boulder bow bracket brand brim brook broth buckle buffet bundle burger
+cabbage cadet camera canal canoe canyon carpet carrot cartoon castle cattle cellar cement cereal channel chapel chapter charm chase cheetah cherub chimney chord cider cinema circle clerk clinic cloak closet clover cobra cocoa coffee collar colony comet comic coral cottage cotton county cousin crayon cream creek crest cricket crumb crust crystal cuff curtain curve cushion
+dagger dancer dealer debt decade dentist desert detail device diamond diner dinosaur doctor dollar domino dragon drama dream driver drone drop duet duty
+earring echo effect elf emblem empire energy error event expert fabric falcon fang farmer fault fern fiddle field figure filter finch flask flavor folder forest fossil fountain frame freckle friend fridge frost funnel
+galaxy gallon garage garlic gecko gerbil giraffe glacier glider goblin gopher gorilla gravel gravy guitar habit hammer hamster handle harbor harp hazard helmet hermit heron hinge hobby hockey honey hoop hotel hound hunter
+icon infant insect invite iris island item jacket jaguar jelly jersey jigsaw jockey jungle kayak kernel kettle kidney kitchen koala label lagoon lantern laser lawn layer leader ledge legend lens letter lever library limb linen liner lining locket locust lodge lotus lumber
+magnet mammal manner marble market marsh meadow melon member memo menu metal meteor method mirror missile mitten model moment monster mosaic motel mountain muffin muscle museum mussel napkin nickel noodle novel number nurse nugget
+object office olive omen opera orange orchid organ oyster paddle palace pancake panel parrot pastry patrol peanut pebble pedal pelican pencil pepper petal phone photo picnic pigeon pilgrim pirate pistol planet plank plaza pocket poet potion powder prince prism puddle pumpkin puppet purse puzzle
+rabbit racket radio radish raven razor recipe record relic ribbon riddle rifle ripple rival robin rocket rodent rookie rooster ruby
+saddle sailor salad salmon sample sandal satchel saucer scale scanner scooter season secret seller signal silo singer sketch skull slogan socket soldier sonnet spark sparrow spear sphere spice spinach spiral sponge squid stable stadium statue sticker summit sunset supper surgeon sweater symbol
+tablet tadpole tailor talent target teacher temple tennis thimble thread throne ticket timber toaster token tomb tongue topic tractor trail treaty trophy trumpet tunnel turnip
+umpire unicorn vacuum vapor velvet vessel village vision volcano voyage waffle waiter walnut walrus wardrobe warrior weasel wedge whisker whistle widget willow window wizard wrinkle yacht yogurt
+heart hearth earth path bath oath moth cloth sloth broth booth
+bead lead load road toad goad gear rear tear year hear fear beer peer steer seer
+cane lane mane pane vane wane bane cape tape nape gape rate gate mate fate date crate plate slate skate state
+bone cone hone tone zone stone drone phone throne
+lime time mime dime chime crime slime grime prime
+hole mole pole role sole stole
+cove dove love glove grove stove trove
+cork fork pork stork york
+dune tune rune prune
+mare care dare fare hare pare rare share snare spare stare scare flare glare blare
+bark dark lark mark park shark spark
+peak beak leak teak creak sneak speak streak
+crest chest guest jest nest pest quest test vest west zest
+dip hip lip nip rip sip tip zip ship chip drip grip slip snip strip trip whip
+mop top cop hop pop shop stop crop drop flop prop chop slop
+cog dog fog hog jog log bog frog clog smog
+bud cud mud spud stud thud
+rug bug hug jug mug tug plug slug shrug
+bun gun nun pun run sun stun
+bin fin kin pin tin win chin grin shin skin spin twin
+den hen pen ten wren glen
+can fan man pan van ban clan plan scan span
+cat hat mat rat vat bat chat
+jet net pet vet
+dot jot lot pot rot tot knot plot shot slot spot trot
+cub hub nub pub rub sub tub club snub stub grub scrub
+mat mast past vast cast fast last blast
+pint mint hint lint tint print sprint glint
+cord lord word sword ford
+wing ring king sing ding ping sting swing thing bring cling fling spring string
+bang fang gang hang pang tang
+song gong tong prong
+pump bump dump hump jump lump rump stump clump trump
+bunk dunk hunk junk monk punk trunk skunk
+bell cell dell fell sell tell well yell dwell shell smell spell swell
+bill dill fill gill hill kill mill pill sill till will chill drill frill grill skill spill thrill
+ball call fall gall hall mall wall stall
+dish fish wish swish
+lash mash rash sash cash bash dash gash hash crash flash slash smash splash stash trash
+fern tern
+heap leap reap
+arc ark arm art
+gown town down crown frown brown drown clown
+howl cowl fowl jowl owl prowl scowl growl
+pear bear wear tear swear
+salt malt halt
+mint tent dent rent vent
+age cage page rage sage wage stage
+ice dice rice vice price slice spice
+bake cake fake lake make rake sake take wake brake flake snake stake shake
+bike hike like pike spike strike
+mine dine fine line nine pine vine wine shine spine swine
+dome home tome
+hose nose pose rose close
+cube tube lube
+mule rule
+fume
+sock lock rock dock clock flock knock block shock smock stock
+deck neck peck check speck
+duck luck muck puck suck tuck truck pluck cluck
+back hack jack lack pack rack sack tack black crack shack snack stack track whack
+kick lick nick pick tick wick brick chick click flick slick stick trick
+lamp camp ramp clamp cramp stamp tramp champ
+hint limp
+band hand land sand wand brand gland stand strand
+bend lend mend send tend vend blend spend trend
+bond pond
+fund
+mind find wind bind grind
+gold fold hold mold scold
+belt melt pelt
+gift lift rift sift drift shift thrift
+bolt colt jolt molt volt
+ant pant rant
+dust bust gust lust rust crust trust
+nut cut gut hut jut rut strut
+bud
+pal gal
+bead
+cheer steer
+[plain]
+a i am an as at be by do go he hi if in is it me my no of oh on or so to up us we ah ha ho yo ox ax
+the and but for not you all any are can her him his how its may new now old one our out own see she too two way who why yes yet
+also back been both came come does done each even ever from gave give goes gone good have here into just kept know made make many more most much must next once only over said same seem some such than that them then they this upon very want well went were what when whom will with your
+about above after again along among another around before behind below beneath beside between beyond during either enough every except inside itself never often other others outside since still their there these thing those though three through today under until where which while whose within without would
+he she him her his hers its they them their we us our ours you your yours me my mine myself
+one two three four five six seven eight nine ten eleven twelve twenty thirty forty fifty hundred thousand million first second third fourth fifth
+red blue green pink gold grey gray tan teal navy black white brown purple orange yellow violet silver scarlet crimson amber ivory
+big bigger biggest small smaller smallest tall taller tallest short shorter shortest long longer longest fast faster fastest slow slower slowest
+hot hotter hottest cold colder coldest warm warmer warmest cool cooler coolest wet wetter dry drier driest old older oldest young younger
+new newer newest good better best bad worse worst high higher highest low lower lowest near nearer far farther dark darker light lighter
+happy happier sad sadder glad mad sore sure safe wise wiser rich richer poor deep deeper wide wider late later latest early earlier
+able bare bold bright brave busy calm cheap clean clear close crisp cruel cute damp dear dim dizzy dull eager easy empty equal evil exact
+fair false fancy fat fine firm flat fond free fresh full funny fuzzy gentle giant glum grand grim gross handy hard harsh heavy holy honest hungry huge humble
+icy idle ill jolly keen kind lame large lazy lean left level lively lone lonely loose lost loud lovely lucky main mean meek merry mild minor moist
+narrow nasty neat nice noble numb odd open pale plain plump polite proud pure quick quiet rapid rare raw ready real right ripe rough round rude rusty
+salty same scary sharp shy sick silly simple sleek slim sly smart smooth snug soft solid sour spare stale steep stiff still stout strange strict strong sunny super sweet swift
+tame tender thick thin tidy tight tiny tired tough true ugly vast vivid warm wavy weak weary weird whole wicked wild witty worn wrong yummy zany
+ran run runs running ate eat eats eating eaten sat sit sits sitting won win wins winning got get gets getting saw see sees seen seeing
+bit bite bites biting bitten hid hide hides hiding hidden led lead leads leading fed feed feeds feeding bled bleed bleeds sped speed speeds
+dug dig digs digging hung hang hangs swung swing swings stung sting stings stuck stick sticks struck strike strikes
+fell fall falls falling fallen held hold holds holding told tell tells telling sold sell sells selling
+took take takes taking taken shook shake shakes shaking shaken woke wake wakes waking broke break breaks breaking broken spoke speak speaks
+froze freeze freezes frozen chose choose chooses chosen rode ride rides riding ridden wrote write writes writing written drove drive drives driving driven
+rose rise rises rising risen dove dive dives diving gave give gives giving given lay lie lies lying laid lain
+sang sing sings singing sung rang ring rings ringing rung sank sink sinks sinking sunk drank drink drinks drinking drunk swam swim swims swimming swum
+began begin begins beginning begun spun spin spins spinning
+came come comes coming became become becomes went go goes going gone made make makes making
+said say says saying paid pay pays paying
+knew know knows knowing known grew grow grows growing grown blew blow blows blowing blown threw throw throws thrown flew fly flies flying flown drew draw draws drawn
+wore wear wears wearing worn tore tear tears tearing torn swore swear swears sworn bore bear bears bearing born
+felt feel feels feeling kept keep keeps keeping slept sleep sleeps sleeping swept sweep sweeps sweeping wept weep weeps crept creep creeps
+left leave leaves leaving meant mean means meaning sent send sends sending spent spend spends lent lend lends bent bend bends built build builds
+found find finds finding bound bind binds wound wind winds ground grind grinds
+lost lose loses losing shot shoot shoots shooting fought fight fights fighting caught catch catches catching taught teach teaches bought buy buys buying brought bring brings thought think thinks thinking sought seek seeks
+stood stand stands standing understood
+did does doing done had has having was were been being is am are
+men man women woman children child feet foot teeth geese goose mice mouse oxen
+knife knives leaf leaves wolf wolves life lives wife wives half halves shelf shelves loaf loaves thief thieves elves calf calves scarf scarves
+hero heroes echo echoes tomato tomatoes potato potatoes
+sheep deer fish moose
+news glasses scissors pants jeans
+dew few hew mew new pew sew yew brew chew crew drew flew grew knew screw shrew stew threw view
+ail aim air ale ant ape apt arc are arm art ask ate awe awl axe aye
+bad bag ban bar bat bay bed bee beg bet bib bid big bin bit boa bob bog boo bow box boy bud bug bun bus but buy bye
+cab cad cam can cap car cat cob cod cog con coo cop cot cow coy cry cub cud cue cup cur cut
+dab dad dam day den dew did die dig dim din dip doe dog don dot dry dub dud due dug dye
+ear eat ebb eel egg ego elf elk elm emu end era eve ewe eye
+fad fan far fat fax fed fee fen few fib fig fin fir fit fix flu fly foe fog for fox fry fun fur
+gab gag gal gap gas gel gem get gig gin gnu god got gum gun gut guy gym
+had hag ham has hat hay hem hen her hew hey hid him hip his hit hob hog hop hot how hub hue hug hum hut
+ice icy ill imp ink inn ion ire irk ivy jab jag jam jar jaw jay jet jig job jog jot joy jug jut
+keg ken key kid kin kit lab lad lag lap law lax lay lea led leg let lid lie lip lit lob log lot low lug
+mad man map mar mat maw may men met mid mix mob mod mom mop mow mud mug mum nab nag nap nay net new nib nil nip nit nod nor not now nun nut
+oaf oak oar oat odd ode off oft ohm oil old one opt orb ore our out owe owl own pad pal pan pap par pat paw pay pea peg pen pep per pet pew pie pig pin pit ply pod pop pot pox pro pry pub pug pun pup pus put
+rag ram ran rap rat raw ray red rib rid rig rim rip rob rod roe rot row rub rue rug rum run rut rye
+sad sag sap sat saw say sea see set sew shy sin sip sir sis sit six ski sky sly sob sod son sow soy spa spy sty sub sue sum sun sup
+tab tad tag tan tap tar tea tee ten the thy tic tie tin tip toe ton too top tot tow toy try tub tug tux two
+urn use van vat vet vex via vie vow wad wag war was wax way web wed wee wet who why wig win wit woe wok won woo wow yak yam yap yaw yea yen yes yet yew yip you zap zen zig zip zoo
+able ache acid acre aged aide airy ajar akin alas ally alms aloe also alto amid amok anew ankle apex aqua arch area aria arid army arty aunt aura auto avid away awry axis
+babe bail bait bake bald bale balm band bane bang bank bard bare barn bash bass bath bead beak beam bean bear beat beau been beep beer beet bell belt bend bent best bias bide bike bile bilk bill bind bird bite blab bled blew blip blob bloc blot blow blue blur boar boat body boil bold bole bolt bomb bond bone bony book boom boon boor boot bore born boss both bout bowl brag bran brat bred brew brim brow buck buff bulb bulk bull bump bunk buoy burn burp burr bury bush bust busy buzz byte
+cafe cage cake calf call calm came camp cane cape card care carp cart case cash cask cast cave cede cell cent chap char chat chef chew chic chin chip chop chow chug chum cite city clad clam clan clap claw clay clef clip clod clog clot club clue coal coat coax code coil coin coke cola cold colt comb come cone cook cool coop cope copy cord core cork corn cost cosy cozy coup cove cowl crab cram crew crib crop crow cube cuff cull cult curb curd cure curl curt cusp cute
+dais dame damp dare dark darn dart dash data date daub dawn daze dead deaf deal dean dear debt deck deed deem deep deer deft defy deli dell demo dent deny desk dial dice diet dime dine ding dire dirt disc dish disk dive dock dodo doer does dole doll dome done doom door dope dorm dose dote dove down doze drab drag dram draw drew drip drop drub drum dual duck duct dude duel duet duke dull duly dumb dump dune dung dunk dusk dust duty
+each earl earn ease east easy eats echo edge edgy edit else emit envy epic even ever evil exam exit expo eyed face fact fade fail fair fake fall fame fang fare farm fast fate fawn faze fear feat feed feel feet fell felt fend fern feud fiat fife file fill film find fine fire firm fish fist five flag flak flap flat flaw flax flea fled flee flew flex flip flit flog flop flow flub flue flux foal foam foil fold folk fond font food fool foot ford fore fork form fort foul four fowl foxy fray free fret frog from fuel full fume fund funk fury fuse fuss fuzz
+gaff gage gain gait gala gale gall game gang gape garb gash gasp gate gave gawk gaze gear geek gene gent germ gift gild gill gilt gird girl gist give glad glee glen glib glow glue glum glut gnat gnaw goad goal goat goes gold golf gone gong good goof goon gore gory gosh gown grab gram gray grew grey grid grim grin grip grit grow grub gulf gull gulp gunk guru gush gust guts
+hack hail hair hale half hall halo halt hand hang hare harm harp hash hate haul have hawk haze hazy head heal heap hear heat heck heed heel heir held helm help hemp herb herd here hero hers hike hill hilt hind hint hire hiss hive hoax hobo hold hole holy home hone honk hood hoof hook hoop hoot hope horn hose host hour howl huge hulk hull hump hung hunk hunt hurl hurt hush husk hymn
+icon idea idle idly idol inch info into iris iron isle itch item jack jade jail jamb jape jazz jeer jell jerk jest jilt jinx jive jock jolt jowl judo jump june junk jury just keel keen keep kelp kept kick kill kiln kilt kind king kink kiss kite kiwi knee knew knit knob knot know
+lace lack lacy lady laid lair lake lamb lame lamp land lane lard lark lash lass last late lava lawn laze lazy lead leaf leak lean leap leek leer left lend lens lent less lest levy liar lice lick life lift like lily limb lime limp line link lint lion lisp list live load loaf loam loan lobe loft logo lone long look loom loop loot lope lord lore lose loss lost loud lout love luck lull lump lung lure lurk lush lust lute
+mace made maid mail maim main make male mall malt mane many mare mark mart mash mask mass mast mate math maul maze mead meal mean meat meek meet meld melt memo mend menu meow mere mesh mess mica mice mild mile milk mill mime mind mine mint mire miss mist mite mitt moan moat mock mode mold mole molt monk mood moon moor moot mope more moss most moth move much muck muff mule mull murk muse mush musk must mute mutt myth
+nail name nape navy near neat neck need neon nerd nest news newt next nice nick nine node none nook noon nope norm nose nosy note noun nude null numb oath obey odds odor ogre okay omen omit once only onto ooze opal open opus oral orca oven over owed owes owls oxen
+pace pack pact page paid pail pain pair pale pall palm pane pang pant park part pass past pate path pave pawn peak peal pear peat peck peek peel peep peer pelt perk perm pest pick pier pike pile pill pine ping pink pint pipe pith pity plan play plea plod plop plot plow ploy plug plum plus pock poem poet poke poky pole poll polo pomp pond pony pool poor pope pore pork port pose posh post pour pout pram pray prey prim prod prom prop prow puck puff pull pulp puma pump punk puny pupa pure purr push putt
+quay quid quit quiz race rack raft rage raid rail rain rake ramp rang rank rant rare rash rasp rate rave raze read real ream reap rear reed reef reek reel rein rely rend rent rest rice rich ride rife riff rift rile rind ring rink riot ripe rise risk rite road roam roar robe rock rode role roll romp roof rook room root rope rose rosy rote rout rove rude ruin rule rump rune rung runt ruse rush rust
+sack safe saga sage said sail sake sale salt same sand sane sang sank sash save scab scam scan scar seal seam sear seat sect seed seek seem seen seep self sell send sent shed shim shin ship shoe shoo shop shot show shun shut sick side sigh sign silk sill silo silt sing sink sire site size skid skim skin skip skit slab slam slap slat slaw sled slew slid slim slip slit slob slop slot slow slug slum slur smog snag snap snip snob snot snow snub snug soak soap soar sock soda sofa soft soil sold sole solo some song soon soot sore sort soul soup sour sown spam span spar spat sped spin spit spot spry spud spun spur stab stag star stay stem step stew stir stop stow stub stud stun such suck suit sulk sung sunk sure surf swab swam swan swap swat sway swim
+tack tact tail take tale talk tall tame tang tank tape tart task taut taxi teal team tear teem tell temp tend tent term tern test text than that thaw them then they thin this thud thug thus tick tide tidy tied tier tile till tilt time tint tiny tire toad tock toed tofu toga toil told toll tomb tome tone took tool toot tore torn tort toss tour tout town tram trap tray tree trek trim trio trip trod trot true tsar tuba tube tuck tuft tuna tune turf turn tusk tutu twig twin type
+ugly undo unit unto upon urge used user vain vale vane vary vase vast veal veer veil vein vent verb very vest veto vial vice view vile vine visa void vole volt vote wade waft wage waif wail wait wake walk wall wand wane want ward ware warm warn warp wart wary wash wasp watt wave wavy waxy weak wean wear weed week weep weld well welt went wept were west wham what when whet whey whim whip whiz whom wick wide wife wild will wilt wily wind wine wing wink wipe wire wise wish wisp with wits woke wolf womb wont wood woof wool word wore work worm worn wove wrap wren writ yank yard yarn yawn yeah year yell yelp yoga yoke yolk your yowl zany zeal zero zest zinc zone zoom
+abide abode about above abuse acorn actor acute adapt adept admit adopt adore adorn adult after again agent agile aging agony agree ahead aisle alarm album alert algae alias alibi alien align alike alive allay alley allot allow alloy aloft alone along aloof aloud alpha altar alter amass amaze amber amble amend amiss amity ample amply amuse angel anger angle angry angst anime ankle annex annoy antic anvil apart apple apply apron aptly arbor ardor arena argue arise armor aroma arose array arrow arson ashen aside askew asset atlas attic audio audit augur avail avert avoid await awake award aware awful awoke axial axiom azure
+bacon badge badly bagel baggy baker balmy banjo barge baron basic basil basin batch baton beach beady beard beast began begin begun being belly below bench berry bible bicep biker bingo birch birth black blade blame bland blank blare blast blaze bleak bleat bleed blend bless blimp blind blink bliss blitz bloat block bloke blond blood bloom blown bluff blunt blurb blurt blush board boast bonus booth booty bored bound bowel boxer brace braid brain brake brand brash brass brave bravo brawl brawn bread break breed briar bribe brick bride brief brine bring brink brisk broad broil broke brood brook broom broth brown brunt brush brute buddy budge buggy bugle build built bulge bulky bully bunch bunny burly burnt burst bushy butte buyer
+cabin cable cacao cache cadet camel cameo canal candy canny canoe caper carat cargo carol carry carve caste catch cater cause cease cedar chafe chain chair chalk champ chant chaos charm chart chase chasm cheap cheat check cheek cheer chess chest chick chide chief child chili chill chime chimp china chirp choir choke chord chore chose chuck chunk churn cider cigar cinch civic civil claim clamp clang clank clash clasp class clean clear cleat cleft clerk click cliff climb cling clink cloak clock clone close cloth cloud clout clove clown cluck clump clung coach coast cobra cocoa colon color comet comic comma conch coral corny couch cough could count court cover covet crack craft cramp crane crank crash crass crate crave crawl craze crazy creak cream credo creed creek creep crepe crept cress crest crick cried crime crimp crisp croak crone crony crook crop cross croup crowd crown crude cruel crumb crush crust crypt cubic curio curly curry curse curve curvy cycle cynic
+daddy daily dairy daisy dance dandy datum daunt dealt death debit debug debut decal decay decor decoy decry deity delay delta delve demon denim dense depot depth derby deter detox deuce devil diary dicey digit diner dingo dingy dirty disco ditch ditto ditty diver dizzy dodge dogma doing dolly donor donut dopey doubt dough dowdy dowel downy dowry dozen draft drain drake drama drank drape drawl drawn dread dream dress dried drier drift drill drink drive droit droll drone drool droop dross drove drown druid drunk dryer dryly duchy dully dummy dumpy dunce dusky dusty duvet dwarf dwell dwelt dying
+eager eagle early earth easel eaten eater ebony eclat edict edify eerie egret eight eject elbow elder elect elegy elfin elite elope elude elves email embed ember emcee empty enact endow enemy enjoy ennui ensue enter entry envoy epoch equal equip erase erect erode error erupt essay ether ethic evade event every evict evoke exact exalt excel exert exile exist expel extol extra exult eying
+fable facet faint fairy faith false fancy farce fatal fatty fault fauna favor feast feign felon femur fence feral ferry fetal fetch fetid fetus fever fewer fiber fibre field fiend fiery fifth fifty fight filer filet filly filmy filth final finch finer first fishy fixer fizzy fjord flack flail flair flake flaky flame flank flare flash flask fleck fleet flesh flick flier fling flint flirt float flock flood floor flora floss flour flout flown fluff fluid fluke flume flung flunk flush flute foamy focal focus foggy foist folio folly foray force forge forgo forte forth forty forum found foyer frail frame frank fraud freak freed freer fresh friar fried frill frisk fritz frock frond front frost froth frown froze fruit fudge fugue fully fungi funky funny furor furry fussy fuzzy
+gaily gamer gamma gamut gassy gaudy gauge gaunt gauze gavel gawky gazer gecko geeky geese genie genre ghost ghoul giant giddy girly girth given giver glade gland glare glass glaze gleam glean glide glint gloat globe gloom glory gloss glove glyph gnash gnome godly going golem golly goner goody gooey goofy goose gorge gouge gourd grace grade graft grail grain grand grant grape graph grasp grass grate grave gravy graze great greed green greet grief grill grime grimy grind gripe groan groin groom grope gross group grout grove growl grown gruel gruff grunt guard guava guess guest guide guild guile guilt guise gulch gully gumbo gummy guppy gusto gusty
+habit hairy halve handy happy hardy harem harpy harsh haste hasty hatch hater haunt haven havoc hazel heady heard heart heath heave heavy hedge hefty heist helix hello hence heron hilly hinge hippo hitch hoard hobby hoist holly homer honey honor horde horse hotel hotly hound house hovel hover howdy human humid humor humph humus hunch hurry husky hutch hydro hyena hyper
+icily icing ideal idiom idler idyll igloo iliac image imbue impel imply inane inbox incur index inept inert infer ingot inlay inlet inner input inter intro ionic irate irony islet issue itchy ivory
+jaunt jazzy jelly jerky jetty jewel jiffy joint joist joker jolly joust judge juice juicy jumbo jumpy junta juror kappa karma kayak kebab khaki kiosk kitty knack knave knead kneed kneel knelt knife knock knoll known koala krill
+label labor laden ladle lager lance lanky lapel lapse large larva lasso latch later lathe latte laugh layer leach leafy leaky leant leapt learn lease leash least leave ledge leech leery legal leggy lemon lemur leper level lever libel liege light liken lilac limbo limit linen liner lingo lipid lithe liver livid llama loamy loath lobby local locus lodge lofty logic login loopy loose lorry loser louse lousy lover lower lowly loyal lucid lucky lumen lumpy lunar lunch lunge lupus lurch lurid lusty lying lymph lyric
+macaw macho macro madam madly magic magma maize major maker mambo mamma manga mange mango mangy mania manic manly manor maple march marry marsh mason masse match matey mauve maxim maybe mayor mealy meant meaty medal media medic melee melon mercy merge merit merry messy metal meter metro micro midge midst might milky mimic mince miner minim minor minty minus mirth miser missy mocha modal model modem mogul moist molar moldy money month moody moose moral morph mossy motel motif motor motto moult mound mount mourn mouse mouth mover movie mower mucky mucus muddy mulch mummy munch mural murky mushy music musky musty myrrh
+nadir naive nanny nasal nasty natal naval navel needy neigh nerdy nerve never newer newly nicer niche niece night ninja ninth noble nobly noise noisy nomad noose north nosey notch novel nudge nurse nutty nylon nymph
+oaken obese occur ocean octal octet odder oddly offal offer often olden older olive omega onion onset opera opine opium optic orbit order organ other otter ought ounce outdo outer outgo ovary ovate overt ovine ovoid owing owner oxide ozone
+paddy pagan paint paler palsy panel panic pansy papal paper parer parka parry parse party pasta paste pasty patch patio patsy patty pause payee payer peace peach pearl pecan pedal penal pence penne penny perch peril perky pesky pesto petal petty phase phone phony photo piano picky piece piety piggy pilot pinch piney pinky pinto piper pique pitch pithy pivot pixel pixie pizza place plaid plain plait plane plank plant plate plaza plead pleat plied plier pluck plumb plume plump plunk plush poesy point poise poker polar polka polyp pooch poppy porch poser posit posse pouch pound pouty power prank prawn preen press price prick pride pried prime primo print prior prism privy prize probe prone prong proof prose proud prove prowl proxy prude prune psalm pudgy puffy pulpy pulse punch pupil puppy puree purer purge purse pushy putty
+quack quail quake qualm quark quart quash quasi queen queer quell query quest queue quick quiet quill quilt quirk quite quota quote quoth
+rabbi rabid racer radar radii radio rainy raise rajah rally ramen ranch range rapid rarer raspy ratio ratty raven rayon razor reach react ready realm rearm rebar rebel rebus rebut recap recur recut reedy refer refit regal rehab reign relax relay relic remit renal renew repay repel reply rerun reset resin retch retro retry reuse revel revue rhino rhyme rider ridge rifle right rigid rigor rinse ripen riper risen riser risky rival river rivet roach roast robin robot rocky rodeo rogue roomy roost rotor rouge rough round rouse route rover rowdy rower royal ruddy ruder rugby ruler rumba rumor rupee rural rusty
+sadly safer saint salad sally salon salsa salty salve salvo sandy saner sappy sassy satin satyr sauce saucy sauna saute savor savvy scald scale scalp scaly scamp scant scare scarf scary scene scent scion scoff scold scone scoop scope score scorn scour scout scowl scram scrap scree screw scrub scrum scuba sedan seedy segue seize sense sepia serif serum serve setup seven sever sewer shack shade shady shaft shake shaky shale shall shame shank shape shard share shark sharp shave shawl shear sheen sheep sheer sheet sheik shelf shell shied shift shine shiny shire shirk shirt shoal shock shone shook shoot shore shorn short shout shove shown showy shrew shrub shrug shuck shunt shush shyly siege sieve sight sigma silky silly since sinew singe siren sixth sixty skate skier skiff skill skimp skirt skulk skull skunk slack slain slang slant slash slate slave sleek sleep sleet slept slice slick slide slime slimy sling slink sloop slope slosh sloth slump slung slunk slurp slush slyly smack small smart smash smear smell smelt smile smirk smite smith smock smoke smoky snack snail snake snaky snare snarl sneak sneer snide sniff snipe snoop snore snort snout snowy snuck snuff soapy sober soggy solar solid solve sonar sonic sooth sooty sorry sound south sower space spade spank spare spark spasm spawn speak spear speck speed spell spelt spend spent spice spicy spied spiel spike spiky spill spilt spine spiny spire spite splat split spoil spoke spoof spook spool spoon spore sport spout spray spree sprig spunk spurn spurt squad squat squib stack staff stage staid stain stair stake stale stalk stall stamp stand stank stare stark start stash state stave stead steak steal steam steed steel steep steer stein stern stick stiff still stilt sting stink stint stock stoic stoke stole stomp stone stony stood stool stoop store stork storm story stout stove strap straw stray strip strut stuck study stuff stump stung stunk stunt style suave sugar suing suite sulky sully sumac sunny super surer surge surly sushi swami swamp swarm swash swath swear sweat sweep sweet swell swept swift swill swine swing swirl swish swoon swoop sword swore sworn swung synod syrup
+tabby table taboo tacit tacky taffy taint taken taker tally talon tamer tango tangy taper tapir tardy tarot taste tasty tatty taunt tawny teach teary tease teddy teeth tempo tenet tenor tense tenth tepee tepid terra terse testy thank theft their theme there these theta thick thief thigh thing think third thong thorn those three threw throb throw thrum thumb thump thyme tiara tibia tidal tiger tight tilde timer timid tipsy titan title toast today toddy token tonal tonic tooth topaz topic torch torso torus total totem touch tough towel tower toxic toxin trace track tract trade trail train trait tramp trash trawl tread treat trend triad trial tribe trice trick tried tripe trite troll troop trope trout trove truce truck truer truly trump trunk truss trust truth tryst tubal tuber tulip tulle tumor tunic turbo tutor twang tweak tweed tweet twice twine twirl twist twixt tying
+udder ulcer ultra umbra uncle uncut under undid undue unfed unfit unify union unite unity unlit unmet unset untie until unwed unzip upper upset urban urine usage usher using usual usurp utile utter
+vague valet valid valor value valve vapid vapor vault vaunt vegan venom venue verge verse verso verve vicar video vigil vigor villa vinyl viola viper viral virus visit visor vista vital vivid vixen vocal vodka vogue voice voila vomit voter vouch vowel vying
+wacky wafer wager wagon waist waive waltz warty waste watch water waver waxen weary weave wedge weedy weigh weird whack whale wharf wheat wheel whelp where which whiff while whine whiny whirl whisk white whole whoop whose widen wider widow width wield wight wimpy wince winch windy wiser wispy witch witty woken woman women woody wooer wooly woozy wordy world worry worse worst worth would wound woven wrack wrath wreak wreck wrest wring wrist write wrong wrote wrung wryly
+yacht yearn yeast yield young youth yummy zebra zesty zonal
+action advice animal answer anyone appear around artist asleep attack autumn
+banana basket battle beauty became before behave belong better beyond bottle bottom bought branch breath bridge bright broken bubble bucket budget burden butter button
+camera candle cannot carpet carrot castle cattle center chance change charge cheese cherry choice choose church circle clever closet cobweb coffee collar colour corner cotton county couple course cousin create credit crisis custom
+damage danger dancer debate decide defend degree demand depend desert design detail device dinner direct divide doctor dollar donkey double dragon drawer driver during
+easily effect effort eighty either eleven empire enable energy engine enough entire escape evenly evening expand expect expert
+fabric factor fairly family famous farmer father fellow fierce figure finger finish flight flower flying follow forest forget formal former fossil fourth freeze friend frozen future
+galaxy garden gather gentle giggle ginger glance global golden gossip govern guitar
+hammer handle happen harbor hardly health heaven height hidden highly hollow honest hungry hunter
+ignore impact income indeed indoor injury insect inside invent island itself jacket jigsaw jungle junior
+kettle kidney kindly kitten ladder lately launch lawyer leader league legend length lesson letter liquid listen little lively lizard locket lonely lovely
+magnet manage manner marble margin market master matter meadow medium memory mental method middle minute mirror mister mitten modern moment monkey mostly mother motion muffin murmur museum myself
+narrow nation native nature nearby nearly needle nephew nickel nobody normal notice number object obtain office online orange orchid origin output oxygen
+paddle palace pantry parcel parent parrot pastry patrol pebble pencil people pepper period person pickle picnic pigeon pillow planet plenty pocket poetry policy polish potato powder praise pretty prince prison profit public puddle pumpkin puppet purple pursue puzzle
+rabbit racket radish random rather reason recent record reduce relief remain remote repair repeat report rescue result return reveal ribbon riddle ripple rocket rubber rumble runner
+saddle safety sailor salmon sample saucer scheme school scream screen script second secret select senior settle shadow shiver shower silent silver simple single sister sketch slight smooth soccer social sorrow source speech spider spirit spread spring square stable starve statue steady sticky stolen strain stream street stress strike string stripe stroke strong studio sudden summer summit sunset supper supply surely survey switch symbol system
+tablet tackle talent target teapot temple tender tennis thirty thread throat throne ticket tickle timber tissue toilet tomato tongue toward travel treaty trophy tunnel turkey turtle twelve twenty
+unable unless unlock untold upward useful valley velvet violet violin vision visual voyage waffle wallet walnut walrus wander warmth wealth weapon weekly weight window winner winter wisdom within wizard wonder wooden worthy writer yellow yonder zipper
+ablaze account amazing ancient anybody balance bandage blanket blossom brother cabbage capital captain careful century chicken climate clothes compass concert control cottage counter courage cracker crystal curtain cushion dentist diamond digital dolphin drawing elegant evening example explore fantasy fashion feather fiction finally fishing gallery general giraffe glimmer glitter goldfish gorilla grammar harmony harvest healthy hearing history holiday horizon hundred husband imagine journey justice kingdom kitchen lantern laundry leather library machine mammoth meaning measure message million minimum mixture monster morning mustard natural network nothing nowhere octopus officer opinion ostrich outside package painter panther partner passage patient pattern peacock penguin perfect picture pilgrim pioneer plastic pleasant popcorn present problem process promise protect pudding pyramid quality quarter rainbow reading regular rooster sandals science scooter seaweed serious shelter shimmer silence sixteen skeleton society soldier special squeeze station stomach storage strange student subject success sunrise surface teacher thunder tonight tornado tractor traffic trumpet unicorn unusual vampire village volcano walking warrior weather welcome western whisper whistle without witness wrinkle
+cot tooth dear near deer late lone prone shone whole stark weak dud dug smug snug fun spun din gin sin thin ran tan bran than sat brat flat spat that bet get let met set wet yet got hot not rang sang long strong plump sunk still tall small stern bent lent sent went spent lice mice nice twice those prose chose stuck sick quick thick damp bland grand fond blond kind blind bold cold sold told felt dwelt swift just must shut sheer
+
+# Verbs that also take -ed/-ing (listed above only as plain words); spelling exceptions live in dictionary.js.
+[verb]
+dye site refer occur admit control equip omit
