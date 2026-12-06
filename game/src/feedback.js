@@ -94,7 +94,12 @@ export function mutated(game, j, before, entry) {
   if (target) {
     fx.sparks($('doseNow'), target, COLOR.dose, 14);
     const fast = j.speed ? `<small>+${j.speed} FAST</small>` : '';
-    fx.floater(`+${entry.points - (j.speed || 0)}${fast}`, target, $('score'));
+    // The points hover just right of the word, clear of the trail and the dose line above it, then fly to the score.
+    const spec = fx.centerOf($('specimen'));
+    const from = fx.centerOf(target);
+    const room = $('app').offsetWidth - 70;
+    const dx = Math.min(spec.x + spec.w / 2 + 62, room) - from.x;
+    fx.floater(`+${entry.points - (j.speed || 0)}${fast}`, target, $('score'), undefined, dx, -10);
   }
   fx.glow(color, 0.16);
   fx.countTo($('score'), before, game.score, 300, 400);

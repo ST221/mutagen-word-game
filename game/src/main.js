@@ -1,5 +1,22 @@
-// Entry point: loads the lexicon, starts a run, wires input to the game and the UI,
-// and stages deterministic scenes for ?shot=howto|play|feedback|end (&seed=N).
+// MUTAGEN, a word-evolution lab. Entry point: loads the lexicon, starts a run, wires input to the game and the UI,
+// fits the board to the window, and stages deterministic scenes for ?shot=howto|play|feedback|end (&seed=N).
+//
+// Module map (game/src, 15 modules):
+//   main.js        entry point: run lifecycle, overlays, fuse ticking, window fitting, screenshot scenes
+//   game.js        rules engine for one run: judge a word, mutate, purge, hints, dead-end swaps, lineage
+//   mutations.js   the four mutations (splice, swap, snip, scramble): name the edit between two words, list neighbours
+//   dictionary.js  the lexicon: words.txt grown into plurals, -s, -ed and -ing forms
+//   doses.js       seeded randomness, the start word and the queue of dose letters
+//   scoring.js     letter mass, streak multiplier, speed bonus, hint cost, rank ladder
+//   difficulty.js  Easy / Normal / Hard / Expert, the adaptive Auto lab, Endless
+//   solver.js      deterministic lab assistant: plays good moves for the screenshot scenes and the tests
+//   fuse.js        the per-dose countdown (holds while an overlay is open, pinnable for screenshots)
+//   input.js       keyboard and button events mapped to game intents
+//   ui.js          state to DOM: header, evolution trail, dose queue, specimen, live preview, keypad, cards
+//   feedback.js    game events to effects and sounds (mutation, rejection, purge, hint, end of run)
+//   fx.js          Web Animations effects: sparks, floaters, banners, confetti; freezable for screenshots
+//   sound.js       synthesized sound effects (Web Audio, no files)
+//   music.js       synthesized chiptune loop that builds with the streak and ducks near burn-out
 
 import { loadLexicon } from './dictionary.js';
 import { Game } from './game.js';
@@ -20,23 +37,23 @@ let seed = Number(params.get('seed')) || 0;
 // Difficulty: ?diff= wins, then the player's last choice (screenshots always use the URL or Normal).
 const DIFF_KEY = 'mutagen.diff';
 const AUTO_KEY = 'mutagen.autoLevel'; // the AUTO level the next run opens at
-function stored(key) { try { return localStorage.getItem(key); } catch { return null; } }
-function store(key, v) { try { localStorage.setItem(key, String(v)); } catch { /* storage unavailable */ } }
-let diffId = DIFFICULTIES[params.get('diff')] ? params.get('diff') : (!shot && DIFFICULTIES[stored(DIFF_KEY)]) ? stored(DIFF_KEY) : 'normal';
+function readSetting(key) { try { return localStorage.getItem(key); } catch { return null; } }
+function writeSetting(key, v) { try { localStorage.setItem(key, String(v)); } catch { /* storage unavailable */ } }
+let diffId = DIFFICULTIES[params.get('diff')] ? params.get('diff') : (!shot && DIFFICULTIES[readSetting(DIFF_KEY)]) ? readSetting(DIFF_KEY) : 'normal';
 let restartOnClose = false; // difficulty changed mid-run from the rules screen
-function autoStart() { return shot ? Number(params.get('level')) || 0 : Number(stored(AUTO_KEY)) || 0; }
+function autoStart() { return shot ? Number(params.get('level')) || 0 : Number(readSetting(AUTO_KEY)) || 0; }
 /** A run is over (or abandoned): the next AUTO run opens one level below where this one stood. */
 const BEST_KEY = 'mutagen.endlessBest';
-function endlessBest() { return Number(stored(BEST_KEY)) || 0; }
+function endlessBest() { return Number(readSetting(BEST_KEY)) || 0; }
 let newBest = false;
 /** ENDLESS: keep the deepest run in this browser. */
 function saveBest() {
   newBest = false;
   if (shot || !game.diff.endless) return;
   const d = game.summary().mutations;
-  if (d > endlessBest()) { store(BEST_KEY, d); newBest = true; }
+  if (d > endlessBest()) { writeSetting(BEST_KEY, d); newBest = true; }
 }
-function saveAutoLevel() { if (!shot && game && game.diff.auto) store(AUTO_KEY, Math.max(0, game.level - 1)); }
+function saveAutoLevel() { if (!shot && game && game.diff.auto) writeSetting(AUTO_KEY, Math.max(0, game.level - 1)); }
 
 let lex;
 let game;
@@ -103,7 +120,7 @@ function newRun(s) {
 function pickDiff(id) {
   if (!DIFFICULTIES[id] || id === diffId) return;
   diffId = id;
-  if (!shot) store(DIFF_KEY, id);
+  if (!shot) writeSetting(DIFF_KEY, id);
   if (overlay === 'howto') {
     if (game.turn === 0 && !game.over) newRun(seed); else restartOnClose = true;
     draw();
@@ -338,7 +355,12 @@ function onKey(k) {
 function stage(name) {
   if (name === 'howto') { draw(); openHowTo(); return; }
   if (name === 'play') {
-    // The cover: a fresh run exactly as a new player first sees it.
+    // The cover: a run in progress. Four doses in (score, streak, an evolution trail), the next mutation
+    // typed and checked live, with its points and a look at the dose after it.
+    autoplay(game, 4);
+    fuse.pin(33);
+    const mv = planMove(game);
+    text = mv ? mv.word : '';
     draw();
     return;
   }
@@ -368,21 +390,32 @@ function stage(name) {
 }
 
 /**
- * The lab is laid out at 1280x800. Slightly smaller windows get it scaled down; anything that would need
- * more than a 20% shrink (phones, 800x600) switches to the compact single-column layout instead, at full size.
+ * The lab is laid out at 1280x800. Slightly smaller windows get it scaled down. Small landscape windows
+ * (768x480, 800x600, a phone on its side) get the SHORT lab instead: a 768x480 board with everything on one
+ * screen, scaled to fill the window. Portrait phones and tablets get the compact single-column layout.
  */
+const SHORT_W = 768;
+const SHORT_H = 480;
 function fitToWindow() {
   const app = document.getElementById('app');
+  const body = document.body;
   // Media queries read the device width even if wide content has stretched a phone's layout viewport
   // (innerWidth can then report the stretched width), so the layout switch uses them.
-  const k = Math.min(1, innerWidth / 1280, innerHeight / 800);
-  const compact = matchMedia('(max-width: 1023px), (max-height: 639px)').matches;
-  document.body.classList.toggle('compact', compact);
-  document.body.classList.toggle('narrow', compact && matchMedia('(max-width: 599px)').matches);
-  if (compact) { app.style.transform = ''; app.style.marginLeft = ''; return; }
+  const small = matchMedia('(max-width: 1023px), (max-height: 639px)').matches;
+  const narrow = small && matchMedia('(max-width: 599px)').matches;
+  const short = small && !narrow && innerWidth / innerHeight >= 1.25;
+  body.classList.toggle('compact', small && !short);
+  body.classList.toggle('narrow', narrow);
+  body.classList.toggle('short', short);
+  app.style.marginTop = '';
+  if (small && !short) { app.style.transform = ''; app.style.marginLeft = ''; return; }
+  const [w, h] = short ? [SHORT_W, SHORT_H] : [1280, 800];
+  const k = Math.min(short ? 1.35 : 1, innerWidth / w, innerHeight / h);
   app.style.transformOrigin = 'top left';
-  app.style.transform = k < 1 ? `scale(${k})` : '';
-  app.style.marginLeft = k < 1 || innerWidth < 1280 ? `${Math.max(0, (innerWidth - 1280 * k) / 2)}px` : '';
+  app.style.transform = k !== 1 ? `scale(${k})` : '';
+  app.style.marginLeft = k !== 1 || innerWidth < w ? `${Math.max(0, (innerWidth - w * k) / 2)}px` : '';
+  if (short) app.style.marginTop = `${Math.max(0, (innerHeight - h * k) / 2)}px`;
+  if (game) draw(); // the evolution trail re-measures how many steps fit
 }
 
 async function boot() {

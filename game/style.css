@@ -839,3 +839,160 @@ body.narrow main { padding-top: 6px; }
 }
 .diff-warn { font-size: 13px; font-weight: 800; color: var(--gold); }
 #overlay button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+/* ---------------- the evolution trail: the lineage so far, right above the specimen ---------------- */
+.trail { width: 100%; flex: none; display: flex; align-items: center; justify-content: center; gap: 5px; min-height: 28px; overflow: hidden; white-space: nowrap; }
+.tr-w { flex: none; font-size: 15px; font-weight: 800; letter-spacing: 0.06em; padding: 2px 8px 1px; border-radius: 7px; color: var(--ink);
+  background: rgba(255, 255, 255, 0.06); border-bottom: 3px solid var(--c); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.07); }
+.tr-w.now { color: #0b1416; background: linear-gradient(180deg, #d6ffbd, var(--green)); border-bottom-color: #4f9a2a; box-shadow: 0 0 14px rgba(140, 255, 90, 0.45); }
+.tr-op { flex: none; font-size: 11px; font-weight: 900; letter-spacing: 0.05em; color: var(--c); padding: 3px 13px 3px 7px;
+  background: color-mix(in srgb, var(--c) 20%, transparent); clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 50%, calc(100% - 8px) 100%, 0 100%); }
+.tr-more { flex: none; color: var(--dim); font-size: 16px; font-weight: 900; }
+.tr-hint { font-size: 12px; font-weight: 600; color: var(--dim); }
+body:not(.compact):not(.short) .specimen-block { margin-top: 0; }
+body.narrow .trail { display: none; }
+
+/* ---------------- SHORT: small landscape windows get a 768x480 board (scaled to fill by fitToWindow) ---------------- */
+body.short #app { width: 768px; height: 480px; margin: 0; }
+body.short .top { height: 46px; padding: 0 12px; }
+body.short .brand { align-items: center; gap: 10px; }
+body.short .logo { font-size: 28px; }
+body.short .tagline { display: none; }
+body.short .stats { gap: 6px; }
+body.short .stat { min-width: 66px; padding: 2px 8px 3px; border-radius: 10px; }
+body.short .stat .lbl { font-size: 11px; letter-spacing: 0.1em; }
+body.short .stat b { font-size: 18px; }
+body.short .vials { height: 22px; gap: 4px; }
+body.short .vial { width: 10px; height: 19px; }
+body.short main { display: block; padding: 6px 10px; }
+body.short .lineage-panel { display: none; }
+/* the rules live in the how-to card here; only the sound toggles stay, up in the header */
+body.short .rules { position: absolute; top: 12px; right: 312px; padding: 0; background: none; border: 0; box-shadow: none; backdrop-filter: none; }
+body.short .rules > :not(h2) { display: none; }
+body.short .rules h2 { font-size: 0; margin: 0; }
+body.short .rules h2 .snd { font-size: 11px; }
+body.short .lab { height: 100%; display: grid; grid-template-columns: 1fr 228px; grid-template-rows: auto auto auto auto auto 1fr auto;
+  column-gap: 10px; row-gap: 3px; align-items: center; justify-items: center; }
+body.short .lab > * { grid-column: 1 / -1; }
+body.short .queue { padding: 3px 14px 4px; gap: 14px; border-radius: 14px; }
+body.short .queue .lbl { font-size: 11px; letter-spacing: 0.1em; }
+body.short .dose-now, body.short .dose-next { gap: 1px; }
+body.short .fuse { width: 46px; height: 46px; }
+body.short .fuse .vial-big { width: 38px; height: 38px; font-size: 23px; }
+body.short .fuse-sec { right: -7px; bottom: -3px; min-width: 24px; height: 17px; padding: 0 4px; font-size: 11px; }
+body.short .next-row { height: 46px; gap: 6px; }
+body.short .vial-small { width: 30px; height: 30px; font-size: 17px; }
+body.short .dose-info { gap: 2px; min-width: 0; }
+body.short .turn-rule { font-size: 17px; line-height: 1.3; white-space: normal; }
+body.short .turn-rule br { display: none; }
+body.short .turn-rule .dchip { min-width: 24px; height: 24px; font-size: 16px; border-radius: 7px; }
+body.short .turn-rule .floor-note, body.short .turn-rule .swapped { display: inline; margin-left: 8px; font-size: 12px; }
+body.short .sub-info { margin-top: 1px; gap: 10px; }
+body.short .viable { font-size: 13px; }
+body.short .viable b { font-size: 15px; }
+body.short .note, body.short .note.hint { font-size: 12px; }
+body.short .trail { min-height: 26px; }
+body.short .specimen-block { flex-direction: row; gap: 12px; margin: 0; }
+body.short .specimen-block .lbl { font-size: 11px; letter-spacing: 0.1em; }
+body.short .tiles { gap: 6px; min-height: 0; }
+body.short .tiles.big .tile { width: 44px; height: 46px; font-size: 29px; border-radius: 8px; }
+body.short .tile { width: 36px; height: 38px; font-size: 23px; border-radius: 8px; }
+body.short .tile.dz::after { left: 8px; right: 8px; bottom: 4px; height: 4px; }
+body.short .entry .tile.slot::before { width: 18px; height: 3px; bottom: 9px; }
+body.short .entry .caret { height: 30px; }
+body.short .flow-arrow { font-size: 11px; line-height: 1; }
+body.short .preview { min-height: 0; padding: 4px 14px; gap: 2px; font-size: 14px; border-radius: 12px; max-width: 100%; }
+body.short .preview .pline { white-space: normal; flex-wrap: wrap; justify-content: center; text-align: center; gap: 6px; }
+body.short .preview.idle .pline { font-size: 14px; }
+body.short .preview .badge { font-size: 12px; padding: 2px 7px; }
+body.short .chk { font-size: 12px; padding: 1px 6px; }
+body.short .preview .sum, body.short .preview .why { font-size: 14px; }
+body.short .preview .sum b { font-size: 16px; }
+body.short .ahead { font-size: 13px; }
+body.short .ahead .dchip { min-width: 20px; height: 20px; font-size: 13px; }
+body.short #keyboard { grid-column: 1; grid-row: 7; margin: 0; gap: 3px; }
+body.short .krow { gap: 4px; }
+body.short .key { width: 46px; height: 31px; font-size: 16px; border-radius: 8px; }
+body.short .key.wide { width: 71px; font-size: 12px; }
+body.short .buttons { grid-column: 2; grid-row: 7; width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 4px; align-self: start; }
+body.short .buttons .btn { height: 33px; min-width: 0; padding: 0 6px; font-size: 14px; border-radius: 9px; white-space: nowrap;
+  display: flex; align-items: center; justify-content: center; gap: 6px; }
+body.short #btnMutate, body.short #btnHint { grid-column: 1 / -1; }
+body.short #btnMutate { font-size: 17px; }
+body.short .fx.floater { font-size: 28px; }
+body.short .fx.floater small { font-size: 14px; }
+body.short .fx.banner { padding: 4px 14px 6px; border-radius: 12px; }
+body.short .fx.banner .bt { font-size: 22px; }
+body.short .fx.banner .bs { font-size: 12px; }
+
+/* SHORT overlays: rules, results and pause each fit the 768x480 board */
+body.short .overlay { padding: 8px; }
+body.short .card { width: 100%; max-height: 464px; overflow-y: auto; padding: 12px 16px; border-radius: 18px; }
+body.short .card .logo { font-size: 30px; }
+body.short .card .sub { font-size: 13px; margin: 2px 0 8px; line-height: 1.3; }
+body.short .howto-grid { grid-template-columns: 1.25fr 1fr; gap: 16px; }
+body.short .howto-grid h3, body.short .end-grid h3 { font-size: 11px; margin: 0 0 5px; }
+body.short .steps { font-size: 13px; line-height: 1.35; gap: 4px; padding-left: 18px; }
+body.short .demo { gap: 4px; }
+body.short .demo-row { grid-template-columns: 24px 1fr; gap: 6px; }
+body.short .demo-row .vial-small { width: 22px; height: 22px; font-size: 13px; }
+body.short .chain { gap: 4px; }
+body.short .mini { gap: 2px; }
+body.short .mini .tile { width: 17px; height: 21px; font-size: 13px; border-radius: 4px; margin-bottom: 3px; }
+body.short .chain .arrow { font-size: 13px; }
+body.short .chain .badge { font-size: 11px; padding: 2px 6px; }
+body.short .callout { margin-top: 7px; padding: 6px 10px; font-size: 12px; line-height: 1.35; border-radius: 10px; }
+body.short .cta { margin-top: 10px; gap: 14px; }
+body.short .cta .btn { font-size: 16px; padding: 9px 18px; }
+body.short .dbtn { font-size: 12px; padding: 4px 9px; border-radius: 8px; }
+body.short .diff-pick { gap: 3px; }
+body.short .diff-pick .seg { gap: 4px; flex-wrap: nowrap; }
+body.short .diff-blurb, body.short .diff-warn { font-size: 11px; }
+body.short .end-head { display: grid; grid-template-columns: auto auto; justify-content: center; align-items: center; column-gap: 20px; text-align: left; }
+body.short .end-head .final { grid-row: 1 / 3; font-size: 58px; }
+body.short .end-head .verdict { font-size: 13px; letter-spacing: 0.2em; }
+body.short .end-head .rank { font-size: 18px; margin: 0; }
+body.short .end-head .rank .stamp { padding: 1px 10px; border-width: 2px; }
+body.short .rank .mode-tag { font-size: 11px; margin-left: 10px; }
+body.short .end-grid { grid-template-columns: 1.4fr 1fr; gap: 16px; margin-top: 8px; }
+body.short .ribbon { font-size: 13px; gap: 5px 3px; }
+body.short .ribbon .rw { padding: 1px 6px; border-bottom-width: 2px; }
+body.short .rgrp { gap: 3px; }
+body.short .ribbon .ar { font-size: 11px; }
+body.short .tally { margin-top: 8px; gap: 5px; }
+body.short .tally .badge { font-size: 11px; padding: 3px 7px; }
+body.short .facts { gap: 6px; }
+body.short .fact { padding: 5px 9px; border-radius: 9px; }
+body.short .fact .k { font-size: 11px; letter-spacing: 0.08em; }
+body.short .fact .v { font-size: 17px; }
+body.short .ladder { margin-top: 8px; gap: 2px 8px; }
+body.short .rung { font-size: 12px; padding: 2px 7px; }
+body.short .ladder-note { font-size: 11px; margin-top: 6px; }
+body.short .pause-card .sub { margin: 6px 0 12px; }
+body.short .pause-menu { gap: 6px; }
+body.short .pause-menu .btn { font-size: 14px; padding: 8px 12px; }
+body.short .howto-card { display: grid; grid-template-columns: auto 1fr; column-gap: 18px; align-items: center; }
+body.short .howto-card .sub { text-align: left; margin: 0; }
+body.short .howto-card .howto-grid, body.short .howto-card .cta { grid-column: 1 / -1; }
+body.short .howto-card .howto-grid { margin-top: 8px; }
+/* desktop: the trail costs a row, so the lab column packs a little tighter to keep the keypad on screen */
+body:not(.compact):not(.short) .lab { gap: 5px; }
+body:not(.compact):not(.short) .trail { min-height: 26px; }
+body:not(.compact):not(.short) .specimen-block { gap: 3px; }
+body:not(.compact):not(.short) .flow-arrow { line-height: 14px; }
+body:not(.compact):not(.short) .preview { padding-top: 6px; padding-bottom: 6px; gap: 3px; }
+body:not(.compact):not(.short) .buttons .btn { padding-top: 8px; padding-bottom: 8px; }
+body:not(.compact):not(.short) .key { height: 40px; }
+/* the logo stays on one line: at 1280x800 the helix used to wrap above MUTAGEN and get clipped by the top edge */
+.logo { white-space: nowrap; }
+/* compact (portrait tablets): the card is sized by the window, not by its widest line */
+body.compact .overlay { grid-template-columns: minmax(0, 1fr); }
+body.compact .card { min-width: 0; }
+body.compact .howto-grid > *, body.compact .end-grid > * { min-width: 0; }
+body.short .btn kbd, body.short .pause-menu kbd { font-size: 11px; }
+/* the compact board's big tiles must not leak into the how-to's mini demo tiles (they pushed the demo past the card) */
+body.compact:not(.narrow) .mini .tile { width: 36px; height: 40px; font-size: 23px; }
+/* phones: the move callout wraps inside the screen instead of running past both edges */
+body.narrow .fx.banner { white-space: normal; width: max-content; max-width: calc(100vw - 16px); padding: 6px 12px 8px; }
+body.narrow .fx.banner .bt { font-size: 24px; }
+body.narrow .fx.banner .bs { font-size: 12px; }

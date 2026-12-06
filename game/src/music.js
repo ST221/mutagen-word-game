@@ -35,7 +35,7 @@ let ducked = false;
 const VOLUME = 0.11;
 const DUCKED = 0.0001; // silent during the last seconds of a fuse: only the countdown ticks play
 
-function setup() {
+function startAudioGraph() {
   if (ctx) return ctx;
   const C = window.AudioContext || window.webkitAudioContext;
   if (!C) return null;
@@ -140,7 +140,7 @@ export const music = {
 
   /** Start the loop from the top (call from a user gesture so the browser allows audio). */
   start() {
-    if (!enabled || timer || !setup()) return;
+    if (!enabled || timer || !startAudioGraph()) return;
     if (ctx.state === 'suspended') ctx.resume();
     step = 0;
     nextTime = ctx.currentTime + 0.05;

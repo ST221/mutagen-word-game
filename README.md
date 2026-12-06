@@ -46,6 +46,8 @@ The seed fixes the start word and dose draw in every grade. Grades were calibrat
 
 Controls: type letters (or click the on-screen keypad), Enter mutates, Backspace erases,
 Tab buys a hint (−5), Esc pauses (resume, restart, purge, rules), `=` or a tap on the specimen copies it into the entry.
+Above the specimen an evolution trail shows the last few words of the lineage, each step tagged with its mutation (T→J SWAP, −J SNIP...).
+The board is laid out for 1280x800; small landscape windows (768x480, 800x600, a phone on its side) get a 768x480 board with everything on one screen.
 On phones the keypad stays pinned to the bottom of the screen. While you type, the move is checked live: which edit it is (highlighted on the tiles),
 four checks (one edit, real word, new, has the dose), the score spelled out, and how many ways the *next* dose would have into your new word. The panel shows how many legal mutations exist, so every dose has an answer.
 If no real word can absorb a dose, the lab swaps it for one that can.
@@ -67,12 +69,13 @@ Serve the `game/` folder over http (for example `node serve.ts`, then open http:
 No build step and no network requests. The word list (`game/words.txt`) was written by hand for this game;
 `src/dictionary.js` grows it into plurals and -s/-ed/-ing forms.
 
-Screenshot scenes: `?shot=play`, `?shot=howto`, `?shot=feedback` and `?shot=end`, each with `&seed=N` (and optionally `&diff=`).
+Screenshot scenes: `?shot=play` (a run in progress, a move typed), `?shot=howto`, `?shot=feedback` and `?shot=end`, each with `&seed=N` (and optionally `&diff=`).
+The submitted screenshots are taken at 768x480 (`shots.json`).
 
 ## Files
 
 - `game/index.html`, `game/style.css`: page and look
-- `game/src/main.js`: boot, input wiring, screenshot scenes
+- `game/src/main.js`: boot, input wiring, window fitting, screenshot scenes (its header lists every module)
 - `game/src/game.js`: rules engine (specimen, doses, vials, streak, lineage)
 - `game/src/mutations.js`: the four mutations, classifying a move and listing neighbours
 - `game/src/dictionary.js`: loads and inflects the lexicon
@@ -80,7 +83,7 @@ Screenshot scenes: `?shot=play`, `?shot=howto`, `?shot=feedback` and `?shot=end`
 - `game/src/scoring.js`: letter mass, multipliers and ranks
 - `game/src/difficulty.js`: the grades, the AUTO lab levels and ENDLESS rules
 - `game/src/solver.js`: picks good moves to stage the screenshot scenes
-- `game/src/ui.js`: rendering and overlays
+- `game/src/ui.js`: rendering (header, evolution trail, dose queue, specimen, live preview, keypad) and overlays
 - `game/src/input.js`: keyboard and mouse
 - `game/src/fuse.js`: the per-dose countdown
 - `game/src/feedback.js`: turns each game event into animation and sound

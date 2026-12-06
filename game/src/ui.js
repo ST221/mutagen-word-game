@@ -75,6 +75,27 @@ export function renderLineage(game) {
   }).join('');
 }
 
+/**
+ * The evolution trail above the specimen: the last few words of the lineage, each step an arrow tagged with its
+ * mutation (T→J SWAP, −I SNIP...), the current word lit. Older steps fold into "…" when the strip runs out of room.
+ */
+export function renderTrail(game) {
+  const el = $('trail');
+  const all = game.lineage;
+  const chip = (e, i) => `<span class="tr-w ${e.kind === 'mutation' ? 'c-' + e.op : 'c-seed'}${i === all.length - 1 ? ' now' : ''}">${esc(U(e.word))}</span>`;
+  const step = (e) => `<span class="tr-op ${e.kind === 'purge' ? 'c-purge' : 'c-' + e.op}">${e.kind === 'purge' ? `✕ ${doseLabel(e.dose)} ${e.timeout ? 'FUSE OUT' : 'PURGED'}` : opTag(e)}</span>`;
+  const build = (n) => {
+    const from = Math.max(0, all.length - n);
+    const parts = from ? [`<span class="tr-more" title="${from} earlier">…</span>`] : [];
+    for (let i = from; i < all.length; i++) parts.push((i > from ? step(all[i]) : '') + chip(all[i], i));
+    if (all.length === 1) parts.push('<span class="tr-hint">each mutation adds a word here</span>');
+    el.innerHTML = parts.join('');
+  };
+  let n = 5;
+  build(n);
+  while (n > 2 && el.scrollWidth > el.clientWidth + 1) build(--n);
+}
+
 /** Twelve dots: absorbed, purged, current, the two visible next doses, and the unknown rest. */
 export function renderTrack(game) {
   const out = [];
@@ -131,8 +152,8 @@ export function renderQueue(game) {
   $('doseNext').innerHTML = game.upcoming.map((c) => `<div class="vial-small">${doseLabel(c)}</div>`).join('') || '<span class="lbl">last dose!</span>';
   const n = game.over ? 0 : game.viable().length;
   $('turnRule').innerHTML = game.over ? (game.deadEnd ? `No real word is one change from <b>${U(game.word)}</b>.` : 'All doses delivered.')
-    : game.dose === WILD ? `Change <b>${U(game.word)}</b> once.<br>Any real word will do.`
-    : `Change <b>${U(game.word)}</b> once.<br>Needs at least one ${dchip(game.dose)}`
+    : game.dose === WILD ? `Change <b>${U(game.word)}</b> once. <br>Any real word will do.`
+    : `Change <b>${U(game.word)}</b> once. <br>Needs at least one ${dchip(game.dose)}`
       + (game.lengthFloor() ? `<span class="floor-note">Lab level ${game.level}: ${game.lengthFloor()}+ letters</span>` : '')
       + (game.swapFrom ? `<span class="swapped">swapped from ${U(game.swapFrom)}: no way in</span>` : '');
   $('viable').innerHTML = game.over ? '' : `<b>${n}</b> legal move${n === 1 ? '' : 's'} right now`;
@@ -223,6 +244,7 @@ export function renderEntry(game, text, judgement, { pendingPurge = false, speed
 export function renderAll(game, text, judgement, opts) {
   renderStats(game);
   renderLineage(game);
+  renderTrail(game);
   renderTrack(game);
   renderQueue(game);
   renderSpecimen(game, text ? judgement : { status: 'empty' });
@@ -304,7 +326,7 @@ export function showHowTo(seed, onStart, picker) {
       <div class="chain"><div class="mini">${tilesHtml(a)}</div><span class="arrow">→</span>
       <div class="mini">${tilesHtml(b, { fresh, freshOp: op })}</div>
       <span class="badge c-${op}">${OPS[op].glyph} ${OPS[op].name}</span></div></div>`).join('');
-  o.innerHTML = `<div class="card">
+  o.innerHTML = `<div class="card howto-card">
     <div class="logo"><span class="helix">⟆</span>MUTA<span class="gen">GEN</span></div>
     <div class="sub">A word-evolution lab. Each turn a dose letter arrives: <b>change your word once into a new real word that contains it</b>.</div>
     <div class="howto-grid">

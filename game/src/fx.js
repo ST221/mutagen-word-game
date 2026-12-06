@@ -135,15 +135,15 @@ export function burst(el, color, delay = 0, n = 12) {
 }
 
 /** "+27" rising from a tile, then flying into the score box. */
-export function floater(text, fromEl, toEl, color = '#ffd84a', dx = 46) {
+export function floater(text, fromEl, toEl, color = '#ffd84a', dx = 46, rise = 52) {
   const a = centerOf(fromEl);
   const b = centerOf(toEl);
   const f = make('floater', text);
   f.style.setProperty('--c', color);
   return run(f, [
     { transform: `translate(${a.x}px, ${a.y - 10}px) translate(-50%, -50%) scale(0.5)`, opacity: 0, easing: 'cubic-bezier(.2,.8,.3,1.2)' },
-    { transform: `translate(${a.x + dx}px, ${a.y - 52}px) translate(-50%, -50%) scale(1.25)`, opacity: 1, offset: 0.2 },
-    { transform: `translate(${a.x + dx + 6}px, ${a.y - 62}px) translate(-50%, -50%) scale(1.1)`, opacity: 1, offset: 0.62, easing: 'cubic-bezier(.5,0,.8,.6)' },
+    { transform: `translate(${a.x + dx}px, ${a.y - rise}px) translate(-50%, -50%) scale(1.25)`, opacity: 1, offset: 0.2 },
+    { transform: `translate(${a.x + dx + 6}px, ${a.y - rise - 10}px) translate(-50%, -50%) scale(1.1)`, opacity: 1, offset: 0.62, easing: 'cubic-bezier(.5,0,.8,.6)' },
     { transform: `translate(${b.x}px, ${b.y}px) translate(-50%, -50%) scale(0.5)`, opacity: 0.2 },
   ], { duration: 1300, easing: 'linear' });
 }

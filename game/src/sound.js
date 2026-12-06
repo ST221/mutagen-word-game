@@ -3,7 +3,7 @@
 let ctx = null;
 let enabled = true;
 
-function audio() {
+function audioContext() {
   if (!enabled) return null;
   if (!ctx) {
     const C = window.AudioContext || window.webkitAudioContext;
@@ -15,7 +15,7 @@ function audio() {
 }
 
 function tone(freq, dur, { type = 'sine', gain = 0.07, slide = 0, delay = 0 } = {}) {
-  const a = audio();
+  const a = audioContext();
   if (!a) return;
   const t0 = a.currentTime + delay;
   const o = a.createOscillator();
@@ -32,7 +32,7 @@ function tone(freq, dur, { type = 'sine', gain = 0.07, slide = 0, delay = 0 } = 
 }
 
 function noise(dur, { gain = 0.08, delay = 0, freq = 1200 } = {}) {
-  const a = audio();
+  const a = audioContext();
   if (!a) return;
   const t0 = a.currentTime + delay;
   const buf = a.createBuffer(1, Math.floor(a.sampleRate * dur), a.sampleRate);
